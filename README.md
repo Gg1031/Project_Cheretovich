@@ -55,7 +55,7 @@
 
 ### 1️⃣ Клонировать репозиторий
 ```bash
-git clone https://github.com/qyqyqbx/Project_Cheretovich.git
+git clone https://github.com/Gg1031/Project_Cheretovich.git
 cd Project_Cheretovich
 ```
 2️⃣ Установить зависимости
@@ -165,7 +165,7 @@ packages/
 👤 Автор
 Черетович Руслан
 
-GitHub: https://github.com/qyqyqbx
+GitHub: https://github.com/Gg1031
 
 📄 Лицензия
 ```MIT
